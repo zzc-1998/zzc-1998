@@ -1,4 +1,4 @@
-### Hello, I'm Zicheng Zhang [(Homepage)](https://zzc-1998.github.io/)👋
+### Hello, I'm Zicheng Zhang [(Homepage)](https://www.zhangzicheng.xyz/)👋
 
 
 [![GitHub Followers](https://img.shields.io/github/followers/zzc-1998?style=social)](https://github.com/zzc-1998)
@@ -6,7 +6,7 @@
 
 - Research Fellow at Shanghai AI Lab🔭
 - Topics: **Quality Assessment**, **Low-level Vision**, **Large Multi-modality Models**🌱
-- My email: zzc1998@sjtu.edu.cn💬
+- My email: orangendazhang@gmail.com💬
 - If you find our work useful, please give us stars!! Thank you!!! 👯
   
 ## Star History
